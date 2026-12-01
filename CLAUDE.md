@@ -1,7 +1,8 @@
 # CLAUDE.md — janis-flow
-> Version 1.1 — 2026-10-28
-> Changes: Key files — sitemap.xml (generated) and robots.txt; measured line counts
-> Previous: Version 1.0 — 2026-06-25 (Initial creation — governance seed)
+> Version 1.2 — 2026-12-01
+> Changes: Standard line (CC_PROMPT_wh_v0.13_cascade_v1.0)
+> Previous: Version 1.1 — 2026-10-28 (Key files — sitemap.xml (generated) and robots.txt; measured line counts). Earlier: Version 1.0 — 2026-06-25 (Initial creation — governance seed)
+> Standard: White House v0.13 (via janishammer-central WH_STANDARD.md)
 
 Project: Janis Flow — Skateboard, surfskate, and lifestyle gear mini-site (BUS04)
 Domain: flow.janishammer.com
