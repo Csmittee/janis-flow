@@ -1,9 +1,17 @@
 # CC_CHAT_LOG.md — janis-flow
-> Version 1.2 — 2026-11-10
-> Changes: CC_SESSION_template_link_cleanup_v1 entry added
-> Previous: Version 1.1 — 2026-10-28 (CC_SESSION_flow_seo_v1 entry added). Earlier: Version 1.0 — 2026-06-25 (Initial creation — first entry)
+> Version 1.3 — 2026-12-01
+> Changes: CC_PROMPT_wh_v0.13_cascade_v1.0 entry added
+> Previous: Version 1.2 — 2026-11-10 (CC_SESSION_template_link_cleanup_v1 entry added). Earlier: Version 1.1 — 2026-10-28 (CC_SESSION_flow_seo_v1 entry added). Earlier: Version 1.0 — 2026-06-25 (Initial creation — first entry)
 
 ---
+## 2026-12-01 — CC_PROMPT_wh_v0.13_cascade_v1.0 (White House v0.13 cascade; site PR janis-flow#5, central PR janishammer-central#83)
+**Did:** 2 paths: CLAUDE.md (Standard line v0.13, new; nothing else changed), this log. No page, style, script, picture, generator, workflow, `_redirects`, `_headers` or function touched.
+**Updated:** NONE (no rule file in this repo). **New files:** NONE.
+**Pending Chat verify:** H1 merged diff = the listed paths only; H2 Cloudflare Pages deploy of the merge (branch control UNVERIFIED here; if a main deploy fails while its branch preview passed, the owner sets Preview branch = None and retries).
+**Flags:** documents only, injector untouched, no WORKER CHANGE; NOT VERIFIED LIVE (Cloudflare deploy of this PR).
+**Previous PR QA:** janishammer-central#68 PASS (closed by CC from ticks 2026-12-01); bicu-website#5 PASS (owner in chat). **Owner QA:** n/a — covered by janishammer-central#83 (documents only, NO STEPS, no boxes).
+---
+
 
 ## 2026-11-10 — CC_SESSION_template_link_cleanup_v1
 **Did:** index.html and th/index.html, renderProducts() only: cards carry data-slug; name-anchor href and card image src are set from JavaScript after render; one click listener on the grid opens the product page (no `${...}` in href, src, onclick or location.href; 0 matches for `/product/${`, `/th/product/${`). Page-run check in headless Chromium on the real files: 27 cards, clean extensionless hrefs, card and name click open the same address. Diffstat 22 lines per file. PROJECT_STATE, this log. Product pages, generator, workflow, head, sitemap, robots untouched.
